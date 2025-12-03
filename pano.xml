@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="1" appversion="7.1.11" start="node1" apprev="21010">
+  <panorama id="node1">
+    <input leveltilesize="510" overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="-3.1000000000000001" levelbiashidpi="1.000" levelbias="0.400" width="1344" height="1344" levelingpitch="-1.8">
+      <level width="1344" height="1344" preload="0" predecode="0"/>
+      <level width="672" height="672" preload="0" predecode="0"/>
+      <level width="336" height="336" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="90" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" tilt="90" fovstereographic="330" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata altitude="27.50" description="" tags="" datetime="14.10.2025 17:44" heading="90" author="" source="" nodeid="node1" comment="" info="" latitude="59.929731" customnodeid="" copyright="" title="" longitude="30.295356"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label wordwrap="1" background="1" border="1" backgroundalpha="1" borderradius="1" width="180" height="20" backgroundcolor="0xffffff" borderalpha="1" bordercolor="0x000000" textalpha="1" textcolor="0x000000" enabled="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" mode="0" backgroundalpha="0.25098"/>
+      <polyhotspot description="" target="" url="{node4}" id="Poly01" title="Лестница">
+        <polystring>-132.58/11.54|-132.01/-2.9|-142.82/-3.19|-142.7/12.94</polystring>
+      </polyhotspot>
+      <polyhotspot description="" target="" url="{node2}" id="Poly02" title="Коридор">
+        <polystring>-85.56/15.12|-84.81/-2.22|-92.95/-2.23|-93.53/15.19</polystring>
+      </polyhotspot>
+      <hotspot pan="-242.85" tilt="68.72" description="" url="https://youtu.be/rZb6Pls3_RY" target="_blank" id="Point01" title="Видео" skinid="ht_url"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" tiltsize="10.000" id="_background" field="90.000" ambientlevel="0.000" nodechangekeep="1" pan="-1.000" loop="1" mode="0" startmutedmobile="0" pansize="10.000">
+        <source mono="1" url="media/Krasnaya_Koroleva_-_Moya_dorogaya_ya_ne_tak_daleko_75060839.mp3"/>
+      </sound>
+    </media>
+    <transition softedge="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" zoomoutpause="1" zoomin="0" zoomout="0" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" delay="none" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control speedwheel="1" rubberband="0" dblclickfullscreen="0" contextvr="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" contextprojections="0" lockedwheel="0" lockedmouse="0" sensitivity="8" lockedkeyboardzoom="0" hideabout="0" lockedkeyboard="0" contextfullscreen="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltilesize="510" overlap="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="-7.0999999999999996" levelbiashidpi="1.000" levelbias="0.400" width="1344" height="1344" levelingpitch="-1.2">
+      <level width="1344" height="1344" preload="0" predecode="0"/>
+      <level width="672" height="672" preload="0" predecode="0"/>
+      <level width="336" height="336" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="270" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" tilt="90" fovstereographic="330" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata altitude="11.73" description="" tags="" datetime="14.10.2025 17:48" heading="270" author="" source="" nodeid="node2" comment="" info="" latitude="59.929731" customnodeid="" copyright="" title="" longitude="30.295428"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label wordwrap="1" background="1" border="1" backgroundalpha="1" borderradius="1" width="180" height="20" backgroundcolor="0xffffff" borderalpha="1" bordercolor="0x000000" textalpha="1" textcolor="0x000000" enabled="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" mode="0" backgroundalpha="0.25098"/>
+      <polyhotspot description="" target="" url="{node3}" id="Poly01" title="Зал">
+        <polystring>-263.02/3.12|-281.47/3.58|-282.95/-24.58|-263.78/-26.92</polystring>
+      </polyhotspot>
+      <polyhotspot description="" target="" url="{node1}" id="Poly02" title="На улицу">
+        <polystring>-170.57/11.71|-169.34/-8.78|-182.07/-8.65|-182.39/12.33</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" tiltsize="10.000" id="_background" field="90.000" ambientlevel="0.000" nodechangekeep="1" pan="-1.000" loop="1" mode="0" startmutedmobile="0" pansize="10.000">
+        <source mono="1" url="media/Krasnaya_Koroleva_-_Moya_dorogaya_ya_ne_tak_daleko_75060839.mp3"/>
+      </sound>
+    </media>
+    <transition softedge="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" zoomoutpause="1" zoomin="0" zoomout="0" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" delay="none" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control speedwheel="1" rubberband="0" dblclickfullscreen="0" contextvr="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" contextprojections="0" lockedwheel="0" lockedmouse="0" sensitivity="8" lockedkeyboardzoom="0" hideabout="0" lockedkeyboard="0" contextfullscreen="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltilesize="510" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="-2.1000000000000001" levelbiashidpi="1.000" levelbias="0.400" width="1344" height="1344" levelingpitch="3.7999999999999998">
+      <level width="1344" height="1344" preload="0" predecode="0"/>
+      <level width="672" height="672" preload="0" predecode="0"/>
+      <level width="336" height="336" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="315" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" tilt="90" fovstereographic="330" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata altitude="12.18" description="" tags="" datetime="14.10.2025 17:58" heading="315" author="" source="" nodeid="node3" comment="" info="" latitude="59.928931" customnodeid="" copyright="" title="" longitude="30.295253"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label wordwrap="1" background="1" border="1" backgroundalpha="1" borderradius="1" width="180" height="20" backgroundcolor="0xffffff" borderalpha="1" bordercolor="0x000000" textalpha="1" textcolor="0x000000" enabled="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" mode="0" backgroundalpha="0.25098"/>
+      <polyhotspot description="" target="" url="{node2}" id="Poly01" title="Коридор">
+        <polystring>-187.17/9.51|-209.21/11.62|-210.28/-28.72|-187.94/-25.48</polystring>
+      </polyhotspot>
+      <polyhotspot description="" target="" url="{node4}" id="Poly02" title="Лестница">
+        <polystring>-119.41/2.27|-131.8/1.96|-131.56/-16.09|-119/-15.49</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" tiltsize="10.000" id="_background" field="90.000" ambientlevel="0.000" nodechangekeep="1" pan="-1.000" loop="1" mode="0" startmutedmobile="0" pansize="10.000">
+        <source mono="1" url="media/Krasnaya_Koroleva_-_Moya_dorogaya_ya_ne_tak_daleko_75060839.mp3"/>
+      </sound>
+    </media>
+    <transition softedge="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" zoomoutpause="1" zoomin="0" zoomout="0" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" delay="none" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control speedwheel="1" rubberband="0" dblclickfullscreen="0" contextvr="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" contextprojections="0" lockedwheel="0" lockedmouse="0" sensitivity="8" lockedkeyboardzoom="0" hideabout="0" lockedkeyboard="0" contextfullscreen="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltilesize="510" overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="-0.20000000000000001" levelbiashidpi="1.000" levelbias="0.400" width="1344" height="1344" levelingpitch="-36.899999999999999">
+      <level width="1344" height="1344" preload="0" predecode="0"/>
+      <level width="672" height="672" preload="0" predecode="0"/>
+      <level width="336" height="336" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="67.5" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" tilt="90" fovstereographic="330" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata altitude="11.71" description="" tags="" datetime="14.10.2025 18:02" heading="67.5" author="" source="" nodeid="node4" comment="" info="" latitude="59.928858" customnodeid="" copyright="" title="" longitude="30.295347"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label wordwrap="1" background="1" border="1" backgroundalpha="1" borderradius="1" width="180" height="20" backgroundcolor="0xffffff" borderalpha="1" bordercolor="0x000000" textalpha="1" textcolor="0x000000" enabled="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" mode="0" backgroundalpha="0.25098"/>
+      <polyhotspot description="" target="" url="{node3}" id="Poly01" title="Зал">
+        <polystring>-117.95/33.54|-117.43/12.95|-135.84/13.34|-137.71/35.35</polystring>
+      </polyhotspot>
+      <polyhotspot description="" target="" url="{node1}" id="Poly02" title="На улицу">
+        <polystring>-178.51/-12.04|-175.26/-32.81|-189.15/-35.32|-190.41/-11.67</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" tiltsize="10.000" id="_background" field="90.000" ambientlevel="0.000" nodechangekeep="1" pan="-1.000" loop="1" mode="0" startmutedmobile="0" pansize="10.000">
+        <source mono="1" url="media/Krasnaya_Koroleva_-_Moya_dorogaya_ya_ne_tak_daleko_75060839.mp3"/>
+      </sound>
+    </media>
+    <transition softedge="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" zoomoutpause="1" zoomin="0" zoomout="0" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" delay="none" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control speedwheel="1" rubberband="0" dblclickfullscreen="0" contextvr="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" contextprojections="0" lockedwheel="0" lockedmouse="0" sensitivity="8" lockedkeyboardzoom="0" hideabout="0" lockedkeyboard="0" contextfullscreen="1" simulatemass="1"/>
+  </panorama>
+  <masternode>
+    <userdata description="" comment="" tags="" copyright="" title="" author=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
